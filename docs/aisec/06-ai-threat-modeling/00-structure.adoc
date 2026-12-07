@@ -1,4 +1,4 @@
- // tag::EN[]
+// tag::EN[]
 == AI Threat Modeling and Risk Analysis
 // end::EN[]
 
@@ -8,4 +8,4 @@ include::02-goal-chapter.adoc[{include_configuration}]
 
 include::03-learning-goals.adoc[{include_configuration}]
 
-include::references.adoc[{include_configuration}]
+include::../99-references/00-references.adoc[{include_configuration}]
