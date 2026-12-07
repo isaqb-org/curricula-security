@@ -1,4 +1,3 @@
-
 // tag::EN[]
 
 === Goal of the Chapter
