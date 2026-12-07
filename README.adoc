@@ -1,4 +1,4 @@
-= iSAQB Advanced Level Curricula for Security (EMBEDDEDSEC, WEBSEC)
+= iSAQB Advanced Level Curricula for Security (EMBEDDEDSEC, WEBSEC, AISEC)
 
 == Status
 image:https://github.com/isaqb-org/curricula-security/actions/workflows/build_main.yml/badge.svg?branch=main["CI – Releases and Main"]
