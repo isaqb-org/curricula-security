@@ -14,7 +14,7 @@ ifeval::["{suffix}" == "EMBEDDEDSEC"]
 |===
 | Duration: 120 min | Practice time: 120 min
 |===
-ifeval::["{suffix}" == "EMBEDDEDSEC"]
+endif::[]
 
 === Terms and Principles
 Asset, Attack Path, Attack Tree, Damage Scenario, Feasibility, Impact, Risk, Security Claim, Security Goal,

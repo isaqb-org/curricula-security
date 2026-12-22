@@ -14,7 +14,7 @@ ifeval::["{suffix}" == "EMBEDDEDSEC"]
 |===
 | Duration: 120 min | Practice time: 150 min
 |===
-ifeval::["{suffix}" == "EMBEDDEDSEC"]
+endif::[]
 
 === Terms and Principles
 Security by Design

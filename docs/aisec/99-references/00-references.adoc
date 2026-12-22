@@ -1,6 +1,6 @@
-
 // tag::EN[]
-== References
+[[aisec-references]]
+== References and Further Reading
 // end::EN[]
 
 include::01-normative-regulation.adoc[{include_configuration}]
@@ -12,3 +12,7 @@ include::03-frameworks-standards.adoc[{include_configuration}]
 include::04-papers-architecture-patterns.adoc[{include_configuration}]
 
 include::05-important-reading.adoc[{include_configuration}]
+
+include::06-attack-taxonomy.adoc[{include_configuration}]
+
+include::07-further-reading.adoc[{include_configuration}]

@@ -1,0 +1,122 @@
+// tag::EN[]
+== Learning Goals Overview
+
+* <<LG-1-1>>
+* <<LG-2-1>>
+* <<LG-3-1>>
+* <<LG-3-2>>
+* <<LG-3-3>>
+* <<LG-3-4>>
+* <<LG-4-1>>
+* <<LG-4-2>>
+* <<LG-4-3>>
+* <<LG-4-4>>
+* <<LG-5-1>>
+* <<LG-5-2>>
+* <<LG-5-3>>
+* <<LG-6-1>>
+* <<LG-6-2>>
+* <<LG-6-3>>
+* <<LG-6-4>>
+* <<LG-6-5>>
+* <<LG-7-1>>
+* <<LG-7-2>>
+* <<LG-7-3>>
+* <<LG-7-4>>
+* <<LG-8-1>>
+* <<LG-8-2>>
+* <<LG-9-1>>
+* <<LG-9-2>>
+* <<LG-9-3>>
+
+<<<
+
+== Essentials
+
+=== What is taught in the AISEC module?
+
+Machine learning (ML), generative AI (GenAI), retrieval-augmented generation (RAG), and agentic AI introduce security risks that require controls across the AI lifecycle. These include training-data and retrieval poisoning, prompt injection, model theft, memory poisoning, excessive agency, and violations of tool and action boundaries.
+
+Participants analyze security risks across data, models, prompts, retrieval, memory, tools, orchestration, identity, and human oversight. They use OWASP, MITRE ATLAS, and NIST threat taxonomies to identify relevant risks and choose architectural patterns that limit the impact of a compromised model.
+
+[[aisec-nine-questions]]
+=== The Nine Security-Architectural Questions
+
+Participants can answer the following questions for an AI-enabled system they design or review. They support their answers with evidence in <<LG-9-2,LG 9-2>>.
+
+. Where are the trust boundaries, and which inputs can an attacker influence across training data, model and adapter provenance, the retrieval corpus, runtime context, and tool output?
+. Which assets, if compromised, produce which damage, and how far does it spread?
+. Who or what is authorized to take which actions, under whose delegated authority, with which credential, and for how long?
+. Which processes and events must be observable, and how can they be traced to the actor and the delegation path?
+. What must be reversible, and what is irreversible and therefore must be gated?
+. If untrusted content compromises model behavior, how far can the impact spread, and which controls still hold?
+. When is human approval required, and what information and authority does the approver need to intervene effectively?
+. What evidence of compliance does the architecture produce, and do the controls still hold when the model, prompt, tool set, or indexed data changes?
+. How do the mitigations trade off cost against other affected quality attributes?
+
+The <<aisec-references,References>> identify the regulations, standards, and industry guidance relevant to these decisions. Participants learn to facilitate AI security workshops, explain risks and controls to technical and non-technical audiences, and justify security patterns and governance decisions.
+
+=== Demarcation and Cross-Module Alignment
+
+AISEC builds on the Security Core and SWARC4AI. The module focuses on architectural security for ML, GenAI, RAG, and agentic AI systems.
+
+* Security Core provides reusable security principles, classical threat modeling, general regulatory context (LG 1-4), and general verification methods (Chapter 3). The AISEC case study applies the Core’s system context, asset analysis, and risk assessment (LG 2-1, LG 2-2, and LG 2-5) to the AI examples in those Core learning goals.
+* https://public.isaqb.org/curriculum-swarc4ai/curriculum-swarc4ai-en.html[SWARC4AI] provides the foundations of AI architecture, including component design, model selection, RAG and agent topologies, and quality attributes. See LG 1-4 for differences between traditional software and AI, LG 2-2 and LG 2-3 for the EU AI Act, and LG 2-5 for compliance documentation.
+
+AISEC excludes mathematical foundations of ML and deep learning, hands-on model training and tuning, general data engineering, legal advice, and vendor-specific configuration. EMBEDDEDSEC covers physical and hardware security.
+
+=== Curriculum Structure and Recommended Durations
+
+[cols="1,5,2", options="header"]
+|===
+| Chapter | Content | Recommended minimum duration (minutes)
+| 1 | Foundations | TBD
+| 2 | AI Threat Modeling and Risk Analysis | TBD
+| 3 | Identity, Authority, and Delegation in AI Systems | TBD
+| 4 | Secure Build-Time Architecture: Data, Model, and Supply Chain | TBD
+| 5 | Secure Run-Time Architecture: Serving, Control Plane, and AI Operations | TBD
+| 6 | Secure Generative AI and RAG Architectures | TBD
+| 7 | Secure Agentic AI Architectures | TBD
+| 8 | Governance, Compliance, and Operational Assurance | TBD
+| 9 | Case Study | TBD
+| Total |  | TBD
+|===
+
+=== Duration, Teaching Method and Further Details
+
+The recommended minimum training duration is 1.5 days. Providers can adapt the duration, teaching methods, exercises, and course structure. The total teaching time and the share for communicative activities are pending. Chapter 2 embeds communication in threat-modeling workshops and risk briefings. Chapter 9 includes stakeholder presentations and discussion of governance decisions.
+
+Licensed training courses for the AISEC module contribute the following credit points towards admission to the final Advanced Level certification exam:
+
+[stripes=none, frame=none, grid=rows]
+|===
+| Methodical Competence | 10 points
+| Technical Competence | 10 points
+| Communicative Competence | 10 points
+|===
+
+=== Prerequisites
+
+Participants should have the following prerequisite knowledge:
+
+* Foundations of software architecture, as taught in CPSA-F accredited trainings.
+* Basic knowledge of models, training and inference, prompts, and embeddings sufficient to follow the architecture discussions.
+* Basic security and identity concepts, including authentication, authorization, OAuth 2.0, OpenID Connect (OIDC), and least privilege.
+
+Knowledge in the following areas may be helpful for understanding some concepts:
+
+* Practical experience operating or integrating ML/GenAI-based systems (MLOps, LLMOps, GenAIOps, AgentOps).
+* Practical experience with RAG or agentic system design.
+* Completion of the SWARC4AI module, or equivalent experience designing AI system architectures.
+* Familiarity with regulatory frameworks relevant to software architecture (GDPR, EU AI Act).
+
+=== Structure of the Curriculum
+
+The individual sections of the curriculum are described according to the following structure:
+
+* Terms and Principles introduces the vocabulary for the topic.
+* Teaching and practice time identifies the recommended minimum time for each chapter. The allocations are pending.
+* Goal of the Chapter explains what participants will be able to do.
+* Learning Goals specifies the knowledge and skills participants develop.
+
+// end::EN[]

@@ -1,4 +1,7 @@
+include::00-essentials.adoc[{include_configuration}]
 
+<<<
+:sectnums:
 include::05-foundations/00-structure.adoc[{include_configuration}]
 
 <<<
@@ -26,4 +29,5 @@ include::12-governance-compliance/00-structure.adoc[{include_configuration}]
 include::13-case-study/00-structure.adoc[{include_configuration}]
 
 <<<
+:sectnums!:
 include::99-references/00-references.adoc[{include_configuration}]

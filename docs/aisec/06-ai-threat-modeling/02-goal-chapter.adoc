@@ -1,8 +1,6 @@
-
 // tag::EN[]
-
 === Goal of the Chapter
 
-This chapter establishes a repeatable, architecture-oriented process by which participants identify AI-specific threat scenarios, assess and prioritize the resulting security risks, and map identified risks to preventive, detective, containment, and recovery controls. The process is organized into three stages: threat identification, rating and prioritization, and mapping to controls. The chapter additionally trains participants to facilitate threat-modeling workshops and to communicate the resulting AI security risks and controls to diverse stakeholder groups.
+This chapter extends the threat-modeling foundation of the Security Core to AI-enabled and agentic architectures. Participants learn to select and justify AI-specific threat-modeling methods and threat catalogs, facilitate AI threat-modeling workshops, and integrate AI lifecycle surfaces, AI assets, and AI risk factors into the shared Security Core risk-analysis process. Production of the prioritized AI Security Risk Register and Risk-to-Control Traceability Matrix is practiced end-to-end in the Chapter 9 case study (LG 9-1).
 
 // end::EN[]

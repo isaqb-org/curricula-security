@@ -1,0 +1,21 @@
+// tag::EN[]
+[[aisec-further-reading]]
+=== Additional Topics for Self-Study
+
+These topics provide background for self-study or extended courses.
+
+* AI systems and traditional software: Learned behavior, non-determinism, emergent capability, and the shared instruction and data channel in language models (SWARC4AI LG 1-4). General principles include Zero Trust, defense in depth, and separation of concerns (Security Core).
+* Policy-as-code tooling: Policy engines that enforce the external authorization described in <<LG-1-1,LG 1-1>>.
+* Cryptographic verification and confidential computing for AI: Signing and attestation of AI artefacts, trusted execution environments (TEEs), confidential containers, and provenance of synthetic outputs through watermarking or fingerprinting.
+* Specialized model-security evaluation: Measuring robustness against data poisoning, backdoors, adversarial inputs, disclosure of training data, and distribution shift. Assess which data and model integrity or confidentiality controls reduce these risks.
+* Continuous evaluation and safety regression testing: Canary and shadow deployments combined with differential and repeated-trial testing to gather behavioural regression evidence before promoting model or prompt changes.
+* Adversarial security evaluation: Assess whether evaluation evidence supports releasing a change. Use deterministic requirements for authorization, isolation, and resource limits to bound residual risk.
+* Internal versus external guardrail topologies: Trade-offs between external wrapper models (latency, inference cost, context overhead) and internal sidecar patterns such as linear probes and activation-space monitoring.
+* Multimodal adversarial perturbations: Consider the integrity of images and documents and the controls that contain unreliable model interpretations.
+* RAG security verification: Evidence for retrieval authorization, index integrity, containment of untrusted content, and sandboxed control flow (Security Core Chapter 3).
+* Formal verification of agents and tools: Determine which properties of a bounded execution environment can be verified and what assumptions the guarantees depend on.
+* Rogue agent modes and behavioural monitoring: Rogue agent failure modes (OWASP ASI10) and monitoring approaches that distinguish behavioural divergence from incorrect output.
+* Agent verification and AgentOps: Verify memory write authorization, provenance, and persistence controls. Trace actions to principals and plans and retain evidence for incident reconstruction.
+* EU AI Act and standards: Review the architecture implications of Articles 9–12, 14–15, 50, 55, and 72 and the roles of provider and deployer (SWARC4AI LG 2-2 and LG 2-3). See <<aisec-references,References>> for ISO/IEC, NIST, ENISA, and BSI guidance.
+
+// end::EN[]

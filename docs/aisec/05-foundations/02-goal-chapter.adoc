@@ -1,9 +1,6 @@
-
 // tag::EN[]
-
 === Goal of the Chapter
 
-This chapter establishes the foundational architectural primitives that make AI security a discipline distinct from general application security. 
-At the end of the chapter, participants can explain why the security methods of the Security Core must be extended for AI systems, which security properties and principles govern that extension, and which classes of controls remain valid when the system under protection is non-deterministic.
+This chapter establishes the foundational architectural primitives that make AI security a discipline distinct from general application security. Building on the general security principles of the Security Core and the AI system fundamentals of SWARC4AI (LG 1-4), participants can explain which security properties govern AI systems, which classes of controls remain valid when the system under protection is non-deterministic, and why authorization must always be enforced outside the model.
 
 // end::EN[]
