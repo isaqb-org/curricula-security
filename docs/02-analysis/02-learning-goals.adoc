@@ -28,12 +28,16 @@ The system context provides necessary information for the security analysis of t
 * Data Flows from and to external systems
 * Assets associated with the system
 
+For an AI-enabled system, a context map can trace data and trust boundaries across ingestion, training or fine-tuning, model delivery, retrieval, and inference. It can also show the flow of tool results and feedback into agent state.
+
 [[LG-2-2]]
 ==== LG 2-2: Identify assets and damage scenarios
 
 Participants understand what assets are and know typical examples.
 Participants are able to identify assets for a given system.
 Participants are able to identify damage scenarios an attack can cause these assets.
+
+Examples of AI assets include datasets, model weights and adapters, prompts, embeddings and indexes, conversation state and persistent memory, and tool definitions.
 
 ifeval::["{suffix}" == "EMBEDDEDSEC"]
 Examples of assets in embedded systems are personally identifiable information, user's health and
@@ -66,6 +70,8 @@ Participants are able to identify and analyze threats for a given system.
 
 Participants understand the goal of assessing the risk of threats and the associated damage scenarios.
 Participants know approaches to classifying and rate attack risks.
+
+When rating a threat to an AI system, consider feasibility, impact, blast radius, reversibility, persistence, detectability, and the authority delegated to autonomous components. Check which existing controls remain effective after model compromise.
 
 ifeval::["{suffix}" == "EMBEDDEDSEC"]
 Examples for common rating systems are CVSS, ISO/SAE 21434 and MITRE's Medical CVSS rubric.

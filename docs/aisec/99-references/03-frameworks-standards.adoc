@@ -1,4 +1,3 @@
-
 // tag::EN[]
 
 === Frameworks, Methods, and Standards
@@ -13,9 +12,9 @@
 
 * [ISO/IEC 23894:2023] AI risk management guidance.
 
-* [ISO/IEC 27090] "Cybersecurity, Artificial Intelligence, Addressing security threats and compromises to artificial intelligence systems".
+* [ISO/IEC 27090:2026] “Cybersecurity — Artificial intelligence (AI) — Addressing security threats and compromises to AI systems”. https://www.iso.org/standard/27090
 
-* [ISO/IEC 27091] Cybersecurity and privacy for AI. DIS; expected to follow 27090.
+* [ISO/IEC 27091] “Cybersecurity and Privacy — Artificial Intelligence — Privacy protection”. https://www.iso.org/standard/56582.html
 
 * [ENISA FAICP] ENISA: "Multilayer Framework for Good Cybersecurity Practices for AI" (June 2023). Also: "Securing Machine Learning Algorithms" (2021).
 

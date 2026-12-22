@@ -1,4 +1,4 @@
-= iSAQB Advanced Level Curricula for Security (EMBEDDEDSEC, WEBSEC)
+= iSAQB Advanced Level Curricula for Security (EMBEDDEDSEC, WEBSEC, AISEC)
 
 == Status
 image:https://github.com/isaqb-org/curricula-security/actions/workflows/build_main.yml/badge.svg?branch=main["CI – Releases and Main"]
@@ -14,6 +14,9 @@ This is <<copyrighted,copyrighted work>>.
 
 This repository contains the source of the iSAQB^(R)^ Advanced Level (CPSA-A) curricula
 *Embedded Security for Architects* (module *EMBEDDEDSEC*) and *Web Security for Architects* (module *WEBSEC*).
+
+Version 2.1 of the AISEC draft (*AI Systems Security*, December 2026) is maintained in English. Build it with
+`./curriculum-build.sh html EN AISEC` or `curriculum-build.bat html EN AISEC`.
 
 The curricula are written in AsciiDoc and built into versioned *PDF and HTML* output in
 *German (DE)* and *English (EN)*. It was created from the

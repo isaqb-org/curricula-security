@@ -1,11 +1,10 @@
-
 // tag::EN[]
 |===
-| Duration: TBD min | Practice time: TBD min
+| Duration: TBD | Practice time: TBD
 |===
 
 === Terms and Principles
 
-Asset inventory, Threat model, Authority model, Confinement pattern, Evidence architecture, Residual risk, Security-architectural questions, Stakeholder presentation
+Asset inventory, Threat model, AI Security Risk Register, Risk-to-Control Traceability Matrix, Authority model, Confinement pattern, Evidence architecture, Residual risk, Nine security-architectural questions, Stakeholder presentation
 
 // end::EN[]

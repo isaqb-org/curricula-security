@@ -1,0 +1,15 @@
+// tag::EN[]
+[[aisec-reference-taxonomy]]
+=== AI-Specific Attack Categories
+
+Use this reference taxonomy for self-study and to identify relevant risks during threat modeling.
+
+[cols="2,4,3,3", options="header"]
+|===
+| Category | Attack Classes | Primary Lifecycle / Architectural Surface | Reference Taxonomies
+| Risks to high-risk AI systems addressed in Article 15 | Data poisoning, model poisoning, adversarial evasion, confidentiality attacks (extraction, membership inference, model inversion), model flaws | Training & fine-tuning pipelines, model weights, inference APIs | https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-15[EU AI Act Art. 15]; NIST AI 100-2; MITRE ATLAS; OWASP ML Top 10
+| GenAI & RAG Application Attacks | Direct prompt injection, indirect prompt injection, retrieval poisoning, memory poisoning, tool-output injection | Context window, retrieved corpora, vector stores, conversation/persistent memory, connectors | OWASP LLM Top 10 (2025); MITRE ATLAS (2025 GenAI extensions)
+| Agentic & Consumption Attacks | Excessive agency, tool misuse, confused deputy, agent-to-agent (A2A) injection, denial of wallet (unbounded consumption) | Agent loop, harness, MCP/tool interfaces, orchestration & token/compute quotas | OWASP Agentic Top 10 (2026); OWASP Agentic Skills Top 10; CSA MAESTRO
+|===
+
+// end::EN[]

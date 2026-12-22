@@ -28,6 +28,19 @@ toc::[]
 :sectnums!:
 include::00a-preamble/00-introduction.adoc[{include_configuration}]
 
+ifeval::["{suffix}" == "AISEC"]
+<<<
+ifeval::["{language}" == "EN"]
+include::aisec/00-structure.adoc[{include_configuration}]
+endif::[]
+ifeval::["{language}" == "DE"]
+== AISEC-Lehrplan
+
+Der AISEC-Lehrplan liegt derzeit auf Englisch vor. Siehe link:curriculum-aisec-en.html[englischer AISEC-Lehrplan].
+endif::[]
+endif::[]
+
+ifeval::["{suffix}" != "AISEC"]
 <<<
 :sectnums!:
 include::00b-basics/00-basics.adoc[{include_configuration}]
@@ -57,3 +70,4 @@ endif::[]
 
 <<<
 include::99-references/00-references.adoc[{include_configuration}]
+endif::[]

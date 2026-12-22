@@ -1,27 +1,26 @@
-
 === {learning-goals}
 
 // tag::EN[]
-
 [[LG-9-1]]
 ==== LG 9-1: Apply the full AISEC method end-to-end to a realistic AI-enabled system
 
 Participants are able to apply the full method end-to-end to a realistic AI-enabled system, whether RAG-based or agentic, addressing in sequence:
 
-* Assets (chapter 2, chapter 4)
-* Threat model and risk register (chapter 2)
-* Authority model (chapter 3)
-* Confinement patterns and run-time controls (chapters 5 to 7)
-* Evidence architecture (chapter 8)
+* Assets and AI artefact inventory (<<LG-4-1,LG 4-1>> and Security Core LG 2-2).
+* Threat model (<<LG-2-1,LG 2-1>>) and prioritized AI Security Risk Register, distinguishing inherent risk, existing controls and their behavior after model compromise, and residual risk across AI-specific risk factors (Security Core LG 2-5).
+* Risk-to-Control Traceability Matrix: mapping identified threats to preventive, detective, containment, and recovery controls and documenting trade-offs with respect to latency, cost, accuracy, privacy, and operability.
+* Authority model and delegation chains (Chapter 3).
+* Confinement patterns and run-time controls (Chapters 5 to 7).
+* Evidence architecture and human oversight design (Chapter 8).
 
 [[LG-9-2]]
 ==== LG 9-2: Answer the nine security-architectural questions with supporting evidence
 
-Participants are able to answer, with supporting evidence from their case work, the nine security-architectural questions established in the Essentials, as applied to the case system.
+Participants can answer the <<aisec-nine-questions,nine security-architectural questions>> for the case system and support their answers with evidence from their case work.
 
 [[LG-9-3]]
 ==== LG 9-3: Present and defend the security architecture and residual risk to non-technical stakeholders
 
-Participants are able to communicate residual risk and the chosen security architecture to a non-technical stakeholder in a structured presentation, to justify the trade-offs made, and to respond to challenges on cost, performance, and innovation impact, demonstrating the communicative competence that turns an architecture into an accepted decision.
+Participants are able to communicate residual risk, regulatory and governance implications, and the chosen security architecture to non-technical stakeholders (e.g., business leadership, board, works council, data protection, operations) in a structured presentation, to justify the trade-offs made, and to respond to challenges on cost, performance, and innovation impact, demonstrating the communicative competence that turns an architecture into an accepted decision.
 
 // end::EN[]

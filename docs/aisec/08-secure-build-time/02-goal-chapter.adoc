@@ -1,7 +1,6 @@
 // tag::EN[]
-
 === Goal of the Chapter
 
-This chapter addresses build-time integrity: securing the assets, pipelines, and third-party components from which an AI system is constructed. At the end of the chapter, participants can determine whether a given AI system and its training pipeline can be trusted, and to which degree the provenance of a model can be verified.
+This chapter addresses build-time integrity: securing the assets, pipelines, and third-party components from which an AI system is constructed. At the end of the chapter, participants can determine whether a given AI system and its training and build pipeline can be trusted, to which degree the provenance of a model can be verified, and how non-deterministic models are systematically tested.
 
 // end::EN[]

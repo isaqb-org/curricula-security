@@ -23,7 +23,7 @@ endif::[]
 
 ifeval::["{suffix}" == "AISEC"]
 :curriculum-short: AISEC
-:curriculum-name: AI Systems Security for Architects
+:curriculum-name: AI Systems Security
 endif::[]
 
 ifeval::["{language}" == "DE"]
